@@ -1,0 +1,244 @@
+
+.container {
+  padding-bottom: 120px;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.typeToggle {
+  background: #f1f5f9;
+  padding: 4px;
+  border-radius: 20px;
+  display: flex;
+}
+
+.toggleBtn {
+  border: none;
+  padding: 4px 16px;
+  border-radius: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  background: transparent;
+  color: var(--text-muted);
+}
+
+.toggleBtnActive {
+  background: var(--primary);
+  color: white;
+}
+
+.detailGrid {
+  display: grid;
+  grid-template-cols: 2fr 1fr;
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 12px;
+
+  border: 1px solid var(--border);
+  margin-bottom: 1.5rem;
+}
+
+.cardBorderless {
+  padding: 0;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  font-size: 0.875rem;
+}
+
+.vitalsGrid {
+  display: grid;
+  grid-template-cols: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.vitalItem {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.vitalIcon {
+  padding: 0.5rem;
+  border-radius: 8px;
+  height: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 1px solid var(--border);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tabBtn {
+  padding: 1rem 1.5rem;
+  border: none;
+  background: none;
+  font-weight: 700;
+  font-size: 0.75rem;
+  cursor: pointer;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.tabBtnActive {
+  background: var(--dark);
+  color: var(--white);
+}
+
+.formContent {
+  padding: 1.5rem;
+}
+
+.formGroup {
+  margin-bottom: 1.5rem;
+}
+
+.formLabel {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  color: var(--text-muted);
+}
+
+.formSelect, .formTextarea {
+  width: 100%;
+  padding: 0.75rem;
+  background: #f8fafc;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: 0.875rem;
+}
+
+.formTextarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.btnPrimary {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background 0.2s;
+}
+
+.btnPrimary:hover {
+  background: var(--primary-hover);
+}
+
+.visitItem {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #f1f5f9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.visitDate {
+  text-align: center;
+}
+
+.visitDivider {
+  width: 1px;
+  height: 30px;
+  background: #f1f5f9;
+  margin: 0 12px;
+}
+
+.footerActions {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  left: 260px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  padding: 1rem 3rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  z-index: 100;
+  transition: left 0.3s ease;
+}
+
+@media (max-width: 1024px) {
+  .detailGrid {
+    grid-template-cols: 1fr;
+  }
+  .footerActions {
+    left: 80px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footerActions {
+    left: 0;
+    padding: 1rem;
+    justify-content: center;
+  }
+  .headerRow {
+    margin-bottom: 1rem;
+  }
+  .formContent {
+    padding: 1rem;
+  }
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .footerActions {
+    flex-direction: column-reverse;
+  }
+  .btnPrimary {
+    width: 100%;
+  }
+  .card{
+    width: 60%;
+   margin-left: 40px;
+  
+
+  }
+}

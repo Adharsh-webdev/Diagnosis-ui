@@ -1,0 +1,26 @@
+
+:root {
+  --primary: #ff6b6b;
+  --primary-hover: #ff5252;
+  --secondary: #e9effd;
+  --bg-main: #f4f7fa;
+  --dark: #1e1e1e;
+  --sidebar-active: #2c2c2c;
+  --text-main: #1a1a1a;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.5;
+}

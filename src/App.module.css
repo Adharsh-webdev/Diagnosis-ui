@@ -1,0 +1,82 @@
+
+.appContainer {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.mainContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.scrollArea {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.5rem;
+  background-color: var(--bg-main);
+}
+
+.overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(2px);
+  z-index: 900;
+}
+
+.titleArea {
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.divider {
+  width: 1px;
+  height: 24px;
+  background: #cbd5e1;
+}
+
+@media (max-width: 768px) {
+  .overlay {
+    display: block;
+  }
+  .scrollArea {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .titleArea {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  .divider {
+    display: none;
+  }
+  .title {
+    font-size: 1.25rem;
+  }
+}
