@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { Calendar, LayoutDashboard, Settings, UserCircle, LogOut, X } from 'lucide-react';
-import styles from './Sidebar.module.css';
+import styles from './sidebar.module.css';
 
 export default function Sidebar({ isOpen, onClose }) {
   return (
